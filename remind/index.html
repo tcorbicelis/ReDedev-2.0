@@ -8,55 +8,75 @@
 
   <meta
     name="description"
-    content="Conheça o ReMind, um app de apoio à saúde mental em desenvolvimento com a colaboração de profissionais da área. Lançamento em breve."
+    content="ReMind: uma experiência digital que une tecnologia, bem-estar emocional e autoconhecimento. Um app ReDedev. Em breve."
   >
 
-  <meta name="theme-color" content="#040b21">
+  <meta name="theme-color" content="#07101C">
 
-  <link rel="icon" type="image/png" href="./logo_remind.png">
+  <link rel="icon" type="image/png" href="./logo_remind_2.png">
   <link rel="stylesheet" href="./remind.css">
+  <script src="./remind.js" defer></script>
 </head>
 
 <body>
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-<header class="page-header">
-  <a
-    class="brand"
-    href="../index.html"
-    aria-label="Voltar ao site da ReDedev"
-  >
-    ReDedev
-  </a>
+  <div class="reading-progress" aria-hidden="true"></div>
 
-  <a class="back-link" href="../index.html">
-    Voltar para a ReDedev
-  </a>
-</header>
+  <!-- Ambiente decorativo -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-waves">
+      <span class="wave wave-one"></span>
+      <span class="wave wave-two"></span>
+      <span class="wave wave-three"></span>
+    </div>
+
+    <div class="particles"></div>
+  </div>
+
+  <header class="page-header">
+    <a class="remind-brand" href="#inicio" aria-label="ReMind início">
+      <img src="./logo_remind_2.png" alt="" width="48" height="48">
+      <span>Re<strong>Mind</strong></span>
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">O ReMind</a>
+      <a href="#proposito">Propósito</a>
+      <a class="back-link" href="../index.html">ReDedev</a>
+    </nav>
+  </header>
 
   <main id="conteudo">
-    <section class="remind-hero" aria-labelledby="remind-title">
+    <!-- Apresentação -->
+    <section class="hero section" id="inicio" aria-labelledby="remind-title">
       <div class="hero-copy">
-        <p class="eyebrow">UM APP REDEDEV</p>
+        <p class="eyebrow">UM PROJETO REDEDEV</p>
 
-        <h1 id="remind-title">Re<span>Mind</span></h1>
+        <div class="hero-brand">
+          <img
+            class="brand-symbol"
+            src="./logo_remind_2.png"
+            alt=""
+            width="100"
+            height="100"
+          >
+
+          <h1 id="remind-title">Re<span>Mind</span></h1>
+        </div>
 
         <p class="tagline">Seu espaço para se ouvir.</p>
 
         <p class="description">
-          Um app de apoio à saúde mental, em desenvolvimento
-          com a colaboração de profissionais da área.
+          Uma nova maneira de se conectar consigo mesmo.
+          Tecnologia, bem-estar emocional e autoconhecimento
+          em uma experiência pensada para o celular.
         </p>
 
         <div class="launch-card">
           <span class="status">Em desenvolvimento</span>
 
-          <h2>Estamos preparando o próximo passo.</h2>
-
-          <p>
-            O ReMind será lançado em breve.
-            O download ainda não está disponível.
-          </p>
+          <h2>Uma nova jornada começa em breve.</h2>
 
           <button
             class="download-button"
@@ -65,50 +85,270 @@
             aria-describedby="download-note"
           >
             <svg
-              width="22"
-              height="22"
+              width="20"
+              height="20"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.8"
+              stroke-width="1.7"
               stroke-linecap="round"
               stroke-linejoin="round"
               aria-hidden="true"
-              focusable="false"
             >
-              <path d="M12 3v12"></path>
-              <path d="m7 10 5 5 5-5"></path>
+              <path d="M12 3v12m-5-5 5 5 5-5"></path>
               <path d="M5 16v4h14v-4"></path>
             </svg>
 
             Baixar ReMind · Em breve
           </button>
 
-          <p class="download-note" id="download-note">
-            O link será disponibilizado nesta página após o lançamento.
+          <p id="download-note">
+            O download será disponibilizado aqui após o lançamento.
           </p>
         </div>
       </div>
 
-      <div class="hero-visual">
-<div class="app-preview">
-  <img
-    src="./splash_remind.png"
-    alt="ReMind — Seu espaço para se ouvir."
-    width="939"
-    height="1675"
-    fetchpriority="high"
-  >
-</div>
+      <div class="device-scene">
+        <div class="device-halo" aria-hidden="true"></div>
 
-        <p class="preview-caption">ReMind · App mobile</p>
+        <div class="device-float">
+          <div class="phone">
+            <div class="phone-screen">
+              <img
+                src="./splash_remind_2.png"
+                alt="Identidade visual do app ReMind: Seu espaço para se ouvir."
+                width="939"
+                height="1675"
+                fetchpriority="high"
+              >
+            </div>
+
+            <span class="phone-camera" aria-hidden="true"></span>
+            <span class="phone-reflection" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <p class="device-caption">ReMind · App mobile</p>
+      </div>
+    </section>
+
+    <!-- História -->
+    <section class="story section" id="sobre" aria-labelledby="story-title">
+      <div class="story-visual reveal">
+        <div class="neural-orbit" aria-hidden="true"></div>
+
+        <img
+          src="./logo_remind_2.png"
+          alt=""
+          width="420"
+          height="420"
+          loading="lazy"
+        >
+
+        <p>Sua mente. Seu tempo. Sua jornada.</p>
+      </div>
+
+      <div class="story-copy reveal">
+        <p class="eyebrow">CONHEÇA O REMIND</p>
+
+        <h2 id="story-title">
+          Existe um universo<br>
+          <span>dentro de você.</span>
+        </h2>
+
+        <p class="lead">
+          Em meio à intensidade da rotina, aos compromissos e à velocidade
+          com que o mundo se transforma, muitas vezes esquecemos de dedicar
+          um momento a nós mesmos.
+        </p>
+
+        <p class="highlight">Foi pensando nisso que nasceu o ReMind.</p>
+
+        <p>
+          Desenvolvido pela ReDedev, o ReMind é uma experiência digital
+          que une tecnologia, bem-estar emocional, autoconhecimento
+          e desenvolvimento pessoal.
+        </p>
+
+        <p>
+          Um espaço pensado para acolher suas emoções, valorizar suas
+          experiências e acompanhar sua jornada de uma maneira diferente.
+        </p>
+
+        <p>
+          Acreditamos que a tecnologia pode ir além da produtividade
+          e da conectividade. Ela também pode nos ajudar a construir
+          uma relação mais consciente com nossos pensamentos,
+          sentimentos e momentos.
+        </p>
+      </div>
+    </section>
+
+    <!-- Faixa visual -->
+    <section class="statement" aria-labelledby="statement-title">
+      <div class="statement-lines" aria-hidden="true"></div>
+
+      <div class="statement-copy reveal">
+        <p class="eyebrow">CONEXÕES QUE IMPORTAM</p>
+
+        <h2 id="statement-title">
+          Tecnologia que vai<br>
+          <span>além da tela.</span>
+        </h2>
+      </div>
+    </section>
+
+    <!-- Propósito -->
+    <section class="purpose section" id="proposito">
+      <div class="section-heading reveal">
+        <p class="eyebrow">O QUE NOS MOVE</p>
+
+        <h2>
+          Uma nova perspectiva sobre<br>
+          <span>o cuidado consigo mesmo.</span>
+        </h2>
+      </div>
+
+      <div class="purpose-grid">
+        <article class="glass-card reveal">
+          <div class="card-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="8"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+          </div>
+
+          <span class="card-number">01</span>
+          <h3>Cuidado no cotidiano</h3>
+
+          <p>
+            Cada detalhe do ReMind está sendo desenvolvido com um propósito:
+            tornar o cuidado consigo mesmo mais acessível, intuitivo
+            e presente no cotidiano.
+          </p>
+        </article>
+
+        <article class="glass-card reveal">
+          <div class="card-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="8" r="3"></circle>
+              <path d="M5 20v-2a7 7 0 0 1 14 0v2"></path>
+            </svg>
+          </div>
+
+          <span class="card-number">02</span>
+          <h3>Espaço para ser você</h3>
+
+          <p>
+            Mais do que um aplicativo, queremos construir uma experiência
+            que respeite sua individualidade, seu ritmo e sua história.
+          </p>
+        </article>
+
+        <article class="glass-card reveal">
+          <div class="card-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="8"></circle>
+              <path d="m15 9-2 4-4 2 2-4 4-2Z"></path>
+            </svg>
+          </div>
+
+          <span class="card-number">03</span>
+          <h3>Novas descobertas</h3>
+
+          <p>
+            Uma experiência que combina inovação, sensibilidade
+            e interatividade de uma forma que você ainda irá descobrir.
+          </p>
+        </article>
+      </div>
+
+      <p class="collaboration reveal">
+        Em desenvolvimento com a colaboração de profissionais
+        da área de saúde mental.
+      </p>
+    </section>
+
+    <!-- Encerramento -->
+    <section class="closing section" aria-labelledby="closing-title">
+      <img
+        class="closing-logo"
+        src="./logo_remind_2.png"
+        alt=""
+        width="560"
+        height="560"
+        loading="lazy"
+      >
+
+      <div class="closing-copy reveal">
+        <p class="eyebrow">
+          ALGUMAS DESCOBERTAS COMEÇAM DE DENTRO PARA FORA.
+        </p>
+
+        <h2 id="closing-title">
+          O próximo passo<br>
+          <span>é para dentro.</span>
+        </h2>
+
+        <p>
+          Estamos preparando algo especial. E, em breve,
+          você poderá fazer parte dessa história.
+        </p>
+
+        <strong>ReMind — Em breve.</strong>
+
+        <a class="closing-link" href="#inicio">Voltar ao início</a>
       </div>
     </section>
   </main>
 
   <footer class="page-footer">
-    <p>ReMind é um projeto da <a href="../">ReDedev</a>.</p>
-    <p>© 2026 ReDedev</p>
+    <div>
+      <a class="remind-brand" href="#inicio">
+        <img src="./logo_remind_2.png" alt="" width="40" height="40">
+        <span>Re<strong>Mind</strong></span>
+      </a>
+
+      <p>Seu espaço para se ouvir.</p>
+    </div>
+
+    <div class="footer-links">
+      <a
+        href="https://instagram.com/rededev.tech/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Instagram da ReDedev
+      </a>
+
+      <a href="../index.html">Uma criação da ReDedev</a>
+
+      <p>© 2026 ReDedev</p>
+    </div>
   </footer>
 </body>
 </html>
