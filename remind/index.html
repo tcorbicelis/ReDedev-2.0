@@ -34,18 +34,32 @@
     <div class="particles"></div>
   </div>
 
-  <header class="page-header">
-    <a class="remind-brand" href="#inicio" aria-label="ReMind início">
-      <img src="./logo_remind_2.png" alt="" width="48" height="48">
-      <span>Re<strong>Mind</strong></span>
-    </a>
+<header class="page-header">
+  <a class="remind-brand" href="#inicio" aria-label="ReMind início">
+    <img src="./logo_remind.png" alt="" width="48" height="48">
+    <span>Re<strong>Mind</strong></span>
+  </a>
 
-    <nav aria-label="Navegação principal">
-      <a href="#sobre">O ReMind</a>
-      <a href="#proposito">Propósito</a>
-      <a class="back-link" href="../index.html">ReDedev</a>
-    </nav>
-  </header>
+  <button
+    class="menu-toggle"
+    id="remind-menu-toggle"
+    type="button"
+    aria-label="Abrir menu"
+    aria-expanded="false"
+    aria-controls="remind-navigation"
+    hidden
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav id="remind-navigation" aria-label="Navegação principal">
+    <a href="#sobre">O ReMind</a>
+    <a href="#proposito">Propósito</a>
+    <a class="back-link" href="../index.html">ReDedev</a>
+  </nav>
+</header>
 
   <main id="conteudo">
     <!-- Apresentação -->

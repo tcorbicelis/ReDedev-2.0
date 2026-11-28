@@ -141,3 +141,77 @@
   configureReveals();
   updateScrollEffects();
 })();
+
+// Menu mobile do ReMind.
+(() => {
+  const header = document.querySelector(".page-header");
+  const toggle = document.querySelector("#remind-menu-toggle");
+  const nav = document.querySelector("#remind-navigation");
+
+  if (!header || !toggle || !nav) return;
+
+  const mobileMenu = window.matchMedia("(max-width: 850px)");
+
+  function setOpen(open) {
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute(
+      "aria-label",
+      open ? "Fechar menu" : "Abrir menu"
+    );
+
+    nav.classList.toggle("is-open", open);
+  }
+
+  function updateLayout() {
+    // Evita manter o foco em um link que será escondido.
+    if (mobileMenu.matches && nav.contains(document.activeElement)) {
+      toggle.focus();
+    }
+
+    setOpen(false);
+  }
+
+  toggle.hidden = false;
+  header.classList.add("menu-ready");
+
+  toggle.addEventListener("click", () => {
+    const open = toggle.getAttribute("aria-expanded") === "true";
+    setOpen(!open);
+  });
+
+  nav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      if (!mobileMenu.matches) return;
+
+      toggle.focus({ preventScroll: true });
+      setOpen(false);
+    });
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      mobileMenu.matches &&
+      toggle.getAttribute("aria-expanded") === "true"
+    ) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (mobileMenu.matches && !header.contains(event.target)) {
+      setOpen(false);
+    }
+  });
+
+  // Fecha quando a navegação por teclado sai do cabeçalho.
+  document.addEventListener("focusin", (event) => {
+    if (mobileMenu.matches && !header.contains(event.target)) {
+      setOpen(false);
+    }
+  });
+
+  mobileMenu.addEventListener("change", updateLayout);
+  updateLayout();
+})();

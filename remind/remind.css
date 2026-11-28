@@ -928,3 +928,466 @@ h1 {
     transform: none;
   }
 }
+
+/* Refinamento para celulares e tablets */
+@media (max-width: 850px) {
+  html {
+    scroll-padding-top: 160px;
+  }
+
+  .section {
+    padding: 56px 6%;
+  }
+
+  /* Cabeçalho compacto */
+  .page-header {
+    top: 10px;
+    width: calc(100% - 24px);
+    margin-top: 12px;
+    padding: 10px 14px;
+    flex-direction: column;
+    gap: 4px;
+    border-radius: 16px;
+  }
+
+  .remind-brand {
+    font-size: 23px;
+  }
+
+  .remind-brand img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .page-header nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .page-header nav a {
+    min-height: 44px;
+    font-size: 14px;
+  }
+
+  .page-header .back-link {
+    padding-inline: 12px;
+  }
+
+  /* Apresentação */
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 42px;
+    padding-top: 44px;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 540px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .hero .eyebrow {
+    max-width: 300px;
+    margin-inline: auto;
+    font-size: 11px;
+    line-height: 1.7;
+    letter-spacing: 1.5px;
+  }
+
+  .hero-brand {
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .brand-symbol {
+    width: clamp(58px, 15vw, 80px);
+  }
+
+  h1 {
+    font-size: clamp(54px, 13vw, 80px);
+    letter-spacing: -2.5px;
+  }
+
+  .tagline {
+    margin: 16px 0;
+    font-size: clamp(21px, 5vw, 26px);
+    line-height: 1.4;
+  }
+
+  .description {
+    max-width: 440px;
+    margin-inline: auto;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* Lançamento */
+  .launch-card {
+    width: 100%;
+    max-width: 410px;
+    margin: 26px auto 0;
+    padding: 22px;
+    text-align: left;
+  }
+
+  .launch-card h2 {
+    font-size: 21px;
+    line-height: 1.4;
+  }
+
+  .status {
+    font-size: 13px;
+  }
+
+  .download-button {
+    min-height: 52px;
+    padding: 14px 12px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  #download-note {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  /* Celular centralizado, com menos perspectiva */
+  .device-scene {
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+  }
+
+  .device-float {
+    width: clamp(210px, 62vw, 270px);
+  }
+
+  .phone {
+    transform: rotateY(-5deg) rotateX(2deg);
+    box-shadow:
+      5px 3px 0 #030710,
+      7px 4px 0 #25334a,
+      12px 24px 40px rgba(0, 0, 0, 0.4);
+  }
+
+  .device-halo {
+    inset: 5% 0;
+    filter: blur(18px);
+  }
+
+  .device-caption {
+    margin-top: 24px;
+    font-size: 13px;
+  }
+
+  /* História */
+  .story {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .story-visual {
+    width: min(100%, 280px);
+    margin-inline: auto;
+  }
+
+  .story-visual > p {
+    margin: 12px 0 0;
+    font-size: 14px;
+  }
+
+  .story-copy {
+    min-width: 0;
+  }
+
+  h2 {
+    font-size: clamp(29px, 7vw, 38px);
+    line-height: 1.25;
+    letter-spacing: -1px;
+  }
+
+  .story-copy h2 br,
+  .section-heading h2 br {
+    display: none;
+  }
+
+  .story-copy p:not(.eyebrow) {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.85;
+  }
+
+  .story-copy .lead {
+    font-size: 18px;
+  }
+
+  /* Faixa de transição */
+  .statement {
+    padding: 64px 6%;
+  }
+
+  .statement h2 {
+    font-size: clamp(34px, 8vw, 48px);
+    line-height: 1.2;
+  }
+
+  /* Cartões */
+  .purpose-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .glass-card {
+    padding: 24px;
+    border-radius: 16px;
+  }
+
+  .glass-card h3 {
+    margin-top: 22px;
+    font-size: 22px;
+  }
+
+  .glass-card p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .collaboration {
+    margin-top: 24px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* Encerramento */
+  .closing {
+    min-height: auto;
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .closing .eyebrow {
+    max-width: 300px;
+    margin-inline: auto;
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  .closing h2 {
+    font-size: clamp(40px, 10vw, 60px);
+    letter-spacing: -1.5px;
+  }
+
+  .closing-copy > p:not(.eyebrow) {
+    margin: 24px auto;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .closing-logo {
+    width: 95%;
+    max-width: 400px;
+  }
+
+  .closing-link {
+    min-height: 44px;
+    padding: 12px 0;
+  }
+
+  /* Rodapé */
+  .page-footer {
+    flex-direction: column;
+    gap: 24px;
+    padding: 30px 6%;
+  }
+
+  .footer-links {
+    width: 100%;
+    gap: 4px;
+    text-align: left;
+  }
+
+  .footer-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  /* Fundo mais discreto */
+  .wave {
+    opacity: 0.45;
+  }
+}
+
+/* Celulares estreitos */
+@media (max-width: 360px) {
+  .page-header nav {
+    gap: 12px;
+  }
+
+  .page-header nav a {
+    font-size: 13px;
+  }
+
+  .page-header .back-link {
+    padding-inline: 8px;
+  }
+
+  .launch-card,
+  .glass-card {
+    padding: 18px;
+  }
+
+  .brand-symbol {
+    width: 52px;
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+
+  .download-button {
+    gap: 7px;
+    font-size: 13px;
+  }
+}
+
+/* Resposta ao toque */
+@media (hover: none) and (pointer: coarse) {
+  a {
+    -webkit-tap-highlight-color: rgba(39, 228, 245, 0.15);
+    touch-action: manipulation;
+  }
+
+  .page-header nav a:active {
+    color: var(--cyan);
+  }
+
+  .glass-card:hover {
+    transform: none;
+    border-color: var(--line);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+}
+
+/* Menu sanduíche do ReMind */
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .page-header {
+    position: sticky;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
+    padding: 10px 14px;
+  }
+
+  .page-header .remind-brand {
+    min-height: 44px;
+  }
+
+  .page-header .menu-toggle:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: rgba(22, 139, 255, 0.06);
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition:
+      transform 0.2s ease,
+      opacity 0.2s ease;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .page-header nav {
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    width: 100%;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+
+  .page-header.menu-ready nav {
+    display: none;
+  }
+
+  .page-header.menu-ready nav.is-open {
+    display: flex;
+    animation: remind-menu-enter 0.2s ease both;
+  }
+
+  .page-header nav a,
+  .page-header nav .back-link {
+    justify-content: flex-start;
+    min-height: 46px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 15px;
+  }
+
+  .page-header nav a:active {
+    background: rgba(39, 228, 245, 0.08);
+  }
+
+  html {
+    scroll-padding-top: 110px;
+  }
+}
+
+@keyframes remind-menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-toggle span {
+    transition: none;
+  }
+
+  .page-header.menu-ready nav.is-open {
+    animation: none;
+  }
+}
